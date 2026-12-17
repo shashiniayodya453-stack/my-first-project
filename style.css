@@ -62,3 +62,21 @@ button {
 button:hover {
     background-color: #512a9c;
 }
+nav {
+    background-color: #6c3fc5;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd6f5;
+}
